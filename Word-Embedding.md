@@ -1,0 +1,1 @@
+Words or phrases from the vocabulary are mapped to vectors of real numbers.
