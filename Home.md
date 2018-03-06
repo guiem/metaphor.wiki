@@ -1,1 +1,1 @@
-Welcome to the metaphor wiki!
+Let's document a little bit! 🤓 
