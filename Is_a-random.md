@@ -6,6 +6,8 @@ The resultant metaphor is _somehow_ related to the original input in the sense t
 
 If the input sentence contains more than one noun, the IS A strategy will chain different metaphors using random connectors ('and', 'whereas', 'on the other hand', 'yet').
 
+It was originally created to test the noun PoS tagging using NLP.
+
 ## Examples
 
 | Input sentence | Metaphor |
