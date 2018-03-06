@@ -2,6 +2,6 @@
 
 | Strategy | Description | Result |
 | -------- | ----------- | :----: |
-| Random | Returns a totally unrelated metaphor | N/A |
+| [Random](https://github.com/guiem/metaphor/wiki/Random) | Returns a totally unrelated metaphor | N/A |
 | Is_a | | N/A |
 | GloVe-v0 | | |
