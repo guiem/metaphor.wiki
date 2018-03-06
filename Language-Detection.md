@@ -1,5 +1,3 @@
-# Language Detection
-
 The usual way to approach this problem in Machine Learning would be to feed the learning algorithm (whatever we chose) with several labeled examples of text in different languages.
 
 Example:
