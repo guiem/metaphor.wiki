@@ -3,9 +3,9 @@ The usual way to approach this problem in Machine Learning would be to feed the 
 Example:
 
 ```
-"Nosotras nos vamos a tomar nuestro tiempo en escribirlo. No tenemos prisa." <-- Spanish
-"Em va fascinar veure l’ingeni subjacent a totes les maniobres." <-- Catalan
-"Pay attention whenever you make a mistake, you might be saving someone’s day" <-- English
+"Nosotras nos vamos a tomar nuestro tiempo en escribirlo. No tenemos prisa." --> Spanish
+"Em va fascinar veure l’ingeni subjacent a totes les maniobres." --> Catalan
+"Pay attention whenever you make a mistake, you might be saving someone’s day" --> English
 ```
 
 But before jumping into a solution utilizing the power of ML, let's follow the KISS principle (Keep it Simple, Stupid). Why not using a list of 
