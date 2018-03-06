@@ -2,6 +2,6 @@
 
 | Strategy | Description | Result |
 | -------- | ----------- | :----: |
-| Random | | N/A |
+| Random | Returns a totally unrelated metaphor | N/A |
 | Is_a | | N/A |
 | GloVe-v0 | | |
