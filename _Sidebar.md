@@ -4,5 +4,5 @@
 * [Strategies](https://github.com/guiem/metaphor/wiki/Strategies)
   * [Random](https://github.com/guiem/metaphor/wiki/Random)
   * [Is_a random](https://github.com/guiem/metaphor/wiki/Is_a-random)
-  * [Word Embedding](https://github.com/guiem/metaphor/wiki/Word-Embedding)
+  * [Word2vec Subst](https://github.com/guiem/metaphor/wiki/Word2vec-Subst)
 * [Language Detection](https://github.com/guiem/metaphor/wiki/Language-Detection)
