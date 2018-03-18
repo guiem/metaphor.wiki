@@ -2,7 +2,7 @@ Let's document a little bit! 🤓
 
 You can start by taking a look at the different [strategies](https://github.com/guiem/metaphor/wiki/Strategies) used to solve the problem of creating metaphors.
 
-Meanwhile, because I hate leaving so much white space, here I'll leave you with some great metaphors:
+Meanwhile, because I hate leaving so much white space, here I present you some great metaphors:
 
 * “_Art washes away from the soul the dust of everyday life._” Pablo Picasso
 
