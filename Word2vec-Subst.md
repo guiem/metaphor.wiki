@@ -15,3 +15,5 @@ It comes out of a cost though: only the most common words (80/20 Rule) in the cu
 
 # Approximate nearest neighbor
 Vectorized cosine distance still may be too slow. This is where [approximate nearest neighbors](https://arxiv.org/abs/1603.09320) shines: returning approximate results but blazingly quickly. Many times you don't need exact optimal results, given we are trying to build metaphors space for ambiguity is more than welcome.
+
+This strategy runs **~700x** faster than the original strategy 😮 
