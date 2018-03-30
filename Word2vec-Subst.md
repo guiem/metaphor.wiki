@@ -1,6 +1,8 @@
 Words or phrases from the vocabulary are mapped to vectors of real numbers.
 In this simple approximation we replace all the NOUNS, ADJECTIVES and ADVERBS present in the original sentence by similar words according to the word embedding distribution.
 
+Different ways to compute the distance between words can be applied:
+
 # Cosine Similarity
 
 Every time we want to substitute a word by its neighbor in the vector space we compute the cosine similarity of all words against the one we want to change.
